@@ -326,12 +326,15 @@ chmod +x ~/storage/shared/SynapseBridge/scripts/UI_main.sh
 
 exit
 ```
+## Tell the model to read ONBOARDING.md, then you may begin interactions with the model.
+
 *Launch the custom UI.<br><br>You can use this command as your start from now on.
 
 START
 ```bash
 synapse
 ```
+
 To exit navigate with the NEXT or PREV buttons to the EXIT window in the UI.
 
 **Standard UI**<br>
@@ -363,6 +366,7 @@ sb-venv-activate
 ollama serve &
 
 ```
+## Tell the model to read ONBOARDING.md, then you may begin interactions with the model.
 
 Standard UI- After initial install is complete, to restore environment:
 * re open 3 terminals
